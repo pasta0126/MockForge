@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="MockForge — fake data for .NET, forged with zero configuration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14111f"/>
+      <stop offset="1" stop-color="#1f1530"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff8a3d" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#ff5e3a" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ff5e3a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="anvil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b5670"/>
+      <stop offset="1" stop-color="#2c283b"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="0.5" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ff4d6d"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="420" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="20" fill="url(#grid)"/>
+
+  <!-- Forge glow -->
+  <circle cx="1000" cy="250" r="230" fill="url(#glow)"/>
+
+  <!-- Anvil -->
+  <g transform="translate(860 250)">
+    <path d="M0 0 H250 Q262 0 262 12 V22 Q200 26 180 50 H70 Q50 26 -40 22 Q-58 20 -70 6 Q-40 0 0 0 Z" fill="url(#anvil)"/>
+    <rect x="0" y="-4" width="250" height="6" rx="3" fill="#8b85a3"/>
+    <path d="M85 50 H165 L178 105 H72 Z" fill="#2c283b"/>
+    <rect x="45" y="105" width="160" height="22" rx="5" fill="#3a3550"/>
+    <!-- Hot ingot -->
+    <rect x="70" y="-18" width="110" height="16" rx="4" fill="url(#hot)"/>
+    <rect x="70" y="-18" width="110" height="16" rx="4" fill="url(#hot)" filter="url(#soft)" opacity="0.8"/>
+  </g>
+
+  <!-- Hammer -->
+  <g transform="translate(1035 120) rotate(28)">
+    <rect x="-6" y="0" width="12" height="120" rx="5" fill="#8a5a3c"/>
+    <rect x="-38" y="-26" width="76" height="34" rx="6" fill="#6f6a85"/>
+    <rect x="-38" y="-26" width="76" height="8" rx="4" fill="#9a94b3"/>
+  </g>
+
+  <!-- Sparks -->
+  <g fill="#ffd166">
+    <circle cx="905" cy="205" r="3"/><circle cx="880" cy="180" r="2"/>
+    <circle cx="955" cy="170" r="2.5"/><circle cx="1010" cy="190" r="2"/>
+    <circle cx="930" cy="150" r="1.8"/><circle cx="1070" cy="215" r="2.4"/>
+    <circle cx="860" cy="215" r="1.6"/><circle cx="985" cy="140" r="1.6"/>
+  </g>
+
+  <!-- Data chips flying out of the forge -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+    <g transform="translate(690 70)">
+      <rect width="190" height="34" rx="17" fill="#2a2140" stroke="#ff8a3d" stroke-opacity="0.6"/>
+      <text x="95" y="22" fill="#ffd9b8" text-anchor="middle">"It is certain"</text>
+    </g>
+    <g transform="translate(905 46)">
+      <rect width="150" height="34" rx="17" fill="#2a2140" stroke="#ff8a3d" stroke-opacity="0.6"/>
+      <text x="75" y="22" fill="#ffd9b8" text-anchor="middle">Ana García</text>
+    </g>
+    <g transform="translate(1075 84)">
+      <rect width="120" height="34" rx="17" fill="#2a2140" stroke="#ff8a3d" stroke-opacity="0.6"/>
+      <circle cx="20" cy="17" r="7" fill="#7c3aed"/>
+      <text x="68" y="22" fill="#ffd9b8" text-anchor="middle">#7C3AED</text>
+    </g>
+    <g transform="translate(720 130)">
+      <rect width="80" height="34" rx="17" fill="#2a2140" stroke="#ff8a3d" stroke-opacity="0.6"/>
+      <text x="40" y="22" fill="#ffd9b8" text-anchor="middle">A ♠</text>
+    </g>
+    <g transform="translate(1130 150)">
+      <rect width="120" height="34" rx="17" fill="#2a2140" stroke="#ffd166" stroke-opacity="0.8"/>
+      <text x="60" y="22" fill="#ffd166" text-anchor="middle">Legendary</text>
+    </g>
+    <g transform="translate(700 195)">
+      <rect width="130" height="34" rx="17" fill="#2a2140" stroke="#ff8a3d" stroke-opacity="0.6"/>
+      <text x="65" y="22" fill="#ffd9b8" text-anchor="middle">1987-04-12</text>
+    </g>
+  </g>
+
+  <!-- Title block -->
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="70" y="150" font-size="86" font-weight="800" fill="#ffffff" letter-spacing="-2">Mock<tspan fill="url(#hot)">Forge</tspan></text>
+    <text x="74" y="198" font-size="26" fill="#c9c2dd">Fake data for .NET, forged with zero configuration.</text>
+  </g>
+
+  <!-- Code snippet -->
+  <g transform="translate(70 238)">
+    <rect width="600" height="110" rx="12" fill="#0f0c18" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="22" cy="20" r="5" fill="#ff5f57"/><circle cx="40" cy="20" r="5" fill="#febc2e"/><circle cx="58" cy="20" r="5" fill="#28c840"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">
+      <text x="22" y="62"><tspan fill="#c792ea">var</tspan><tspan fill="#e6e1f0"> forge = </tspan><tspan fill="#82aaff">MockForgeFactory</tspan><tspan fill="#e6e1f0">.</tspan><tspan fill="#ffcb6b">Create</tspan><tspan fill="#e6e1f0">();</tspan></text>
+      <text x="22" y="90"><tspan fill="#c792ea">var</tspan><tspan fill="#e6e1f0"> answer = forge.</tspan><tspan fill="#ffcb6b">Get</tspan><tspan fill="#e6e1f0">&lt;</tspan><tspan fill="#82aaff">AnswerProvider</tspan><tspan fill="#e6e1f0">&gt;().</tspan><tspan fill="#ffcb6b">Magic8Ball</tspan><tspan fill="#e6e1f0">();</tspan></text>
+    </g>
+  </g>
+
+  <!-- Badges -->
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    <rect x="70" y="368" width="82" height="26" rx="13" fill="#512bd4"/><text x="111" y="386" fill="#fff" text-anchor="middle">.NET 8</text>
+    <rect x="162" y="368" width="82" height="26" rx="13" fill="#004880"/><text x="203" y="386" fill="#fff" text-anchor="middle">NuGet</text>
+    <rect x="254" y="368" width="160" height="26" rx="13" fill="#2a2140" stroke="#ff8a3d" stroke-opacity="0.6"/><text x="334" y="386" fill="#ffd9b8" text-anchor="middle">17 providers · DI</text>
+  </g>
+</svg>

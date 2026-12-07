@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.svg" alt="MockForge — fake data for .NET, forged with zero configuration" width="100%"></p>
+
 # MockForge
 
 A lightweight .NET8 library to generate fake data (mock) with zero configuration.
